@@ -1,0 +1,45 @@
+<h1>Cookie Clicker</h1>
+
+<button id="cookie">🍪 Click Me!</button>
+
+<h2>Cookies: <span id="count">0</span></h2>
+
+<p id="message">Begin clicking!</p>
+
+<script>
+let count = 0;
+
+const button = document.getElementById("cookie");
+const counter = document.getElementById("count");
+const message = document.getElementById("message");
+
+button.addEventListener("click", function () {
+
+    count++;
+
+    counter.textContent = count;
+
+    if (count >= 100) {
+    message.textContent = "🏆 You win! Maybe take a break.";
+    document.body.style.backgroundColor = "gold";
+    button.style.backgroundColor = "green";
+}
+else if (count >= 50) {
+    message.textContent = "😲 Are you still clicking?";
+    document.body.style.backgroundColor = "lightcoral";
+    button.style.backgroundColor = "orange";
+}
+else if (count >= 25) {
+    message.textContent = "🍪 Wow, that's a lot of cookies!";
+    document.body.style.backgroundColor = "lightblue";
+    button.style.backgroundColor = "purple";
+}
+else if (count >= 10) {
+    message.textContent = "🎉 You're just getting started!";
+    document.body.style.backgroundColor = "lightgreen";
+    button.style.backgroundColor = "red";
+}
+
+});
+</script>
+
